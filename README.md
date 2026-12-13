@@ -31,7 +31,18 @@ Then open it normally.
 
 > The Mac version hasn't been tested on a real Mac yet. If something's off, tell the person who sent you the link.
 
+## Bringing your playlists in
+
+Paste a playlist link from Spotify, Apple Music or Amazon Music (the import button next to
+Playlists). Unisona finds each song in your own files, on YouTube Music or on SoundCloud.
+Songs it can't find stay in the playlist as links to the original service. Amazon Music
+doesn't share its song lists, so for Amazon, paste the songs themselves (one per line).
+
+The first time a YouTube Music song plays, Unisona downloads its two helpers, yt-dlp and
+Deno (about 70 MB), from their official pages. It never does this in Game Mode.
+
 ## Spotify
 
-Unisona can bring in your Spotify playlists. Spotify only allows people on the app's list,
-so send your Spotify account's email to the person who sent you Unisona first.
+Signing in to Spotify lets you pick from your own playlists and adds a Podcasts page.
+Spotify only allows people on the app's list, so send your Spotify account's email to the
+person who sent you Unisona first.
